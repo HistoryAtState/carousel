@@ -1,8 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <display-order>
     <!-- homepage carousel items appear in this order -->
-    <!-- limited to 3 on current hsg-shell -->
+    <!-- limited to 6 on hsg-jinks -->
     <topic-id>127</topic-id>
     <topic-id>126</topic-id>
     <topic-id>125</topic-id>
+    <topic-id>124</topic-id>
+    <topic-id>123</topic-id>
+    <topic-id>122</topic-id>
 </display-order>
